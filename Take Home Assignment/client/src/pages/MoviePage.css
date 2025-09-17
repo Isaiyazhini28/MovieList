@@ -1,0 +1,25 @@
+.movie-detail {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.movie-detail button {
+  margin-bottom: 16px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.movie-detail h2 {
+  margin-top: 0;
+}
+
+.movie-detail pre {
+  background: #f4f4f4;
+  padding: 10px;
+  overflow-x: auto;
+  border-radius: 4px;
+}

@@ -1,0 +1,19 @@
+.movie-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.movie-card:hover {
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.movie-card h3 {
+  margin: 0 0 8px 0;
+}
+
+.movie-card p {
+  margin: 4px 0;
+}
